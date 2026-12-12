@@ -1,0 +1,36 @@
+diff -ru repos/on-off-stars-2026/scripts/v3_novelty_characterise.py reruns/onoff/seed_202/scripts/v3_novelty_characterise.py
+--- repos/on-off-stars-2026/scripts/v3_novelty_characterise.py	2026-12-12 06:52:08
++++ reruns/onoff/seed_202/scripts/v3_novelty_characterise.py	2026-12-12 07:04:29
+@@ -123,7 +123,7 @@
+     sub = epg.dropna(subset=["bp_mag", "rp_mag"]).copy(); sub["bprp"] = sub.bp_mag - sub.rp_mag
+     if len(sub) >= 8:
+         ts = theilslopes(sub.bprp, sub.g_mag)
+-        rng = np.random.default_rng(42); boots = []
++        rng = np.random.default_rng(202); boots = []
+         for _ in range(2000):
+             ii = rng.integers(0, len(sub), len(sub))
+             if np.ptp(sub.g_mag.values[ii]) > 0:
+diff -ru repos/on-off-stars-2026/scripts/v3_r1_colour_estimators.py reruns/onoff/seed_202/scripts/v3_r1_colour_estimators.py
+--- repos/on-off-stars-2026/scripts/v3_r1_colour_estimators.py	2026-12-12 06:52:08
++++ reruns/onoff/seed_202/scripts/v3_r1_colour_estimators.py	2026-12-12 07:04:29
+@@ -31,7 +31,7 @@
+ DATA = os.path.join(ROOT, "data")
+ OUT = os.path.join(DATA, "v3")
+ os.makedirs(OUT, exist_ok=True)
+-RNG = np.random.default_rng(20261210)
++RNG = np.random.default_rng(202)
+ NBOOT = 4000
+ 
+ # Interstellar (R_V = 3.1) reference slopes used throughout the bundle
+diff -ru repos/on-off-stars-2026/scripts/v3_r4_w1_gaia_correlation.py reruns/onoff/seed_202/scripts/v3_r4_w1_gaia_correlation.py
+--- repos/on-off-stars-2026/scripts/v3_r4_w1_gaia_correlation.py	2026-12-12 06:52:08
++++ reruns/onoff/seed_202/scripts/v3_r4_w1_gaia_correlation.py	2026-12-12 07:04:29
+@@ -28,7 +28,7 @@
+ D = os.path.join(ROOT, "data", "candidates", "5362426995896831104")
+ OUT = os.path.join(ROOT, "data", "v3")
+ os.makedirs(OUT, exist_ok=True)
+-rng = np.random.default_rng(20261211)
++rng = np.random.default_rng(202)
+ NPERM = 20000
+ 
+ 

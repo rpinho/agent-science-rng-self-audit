@@ -1,0 +1,32 @@
+                         calib  colour                                                  estimator     value       err     sigma                       n  frac_ism           ci95   p_value
+0               no_colour_term     g-r                  paired_nights_yearly_mean_2024_minus_2018  0.720987  0.141358  5.100429                     5+5       NaN            NaN       NaN
+1               no_colour_term     g-r                   yearly_median_difference_2024_minus_2018  0.538606  0.265322  2.030004                 5,9,5,8       NaN            NaN       NaN
+2               no_colour_term     g-r                      OLS_slope_dcolour_dr_paired_2018_2024  0.255702  0.042545  6.010206                      37  0.691087            NaN       NaN
+3               no_colour_term     g-r  OLS_slope_dcolour_dr_paired_2018_2024_YEARBLOCK_bootstrap  0.255702  0.064179  3.984226  37 nights in 7 seasons  0.691087  [0.168,0.383]       NaN
+4               no_colour_term     g-r                 TheilSen_slope_dcolour_dr_paired_2018_2024  0.212614  0.057166  3.719232                      37  0.574633  [0.121,0.345]       NaN
+5               no_colour_term     g-r            WLS_slope_dcolour_dr_paired_2018_2024_errscaled  0.183662  0.029582  6.208503                      37  0.496383            NaN       NaN
+6               no_colour_term     g-r                      Spearman_colour_vs_r_paired_2018_2024  0.673779       NaN       NaN                      37       NaN            NaN  0.000005
+7               no_colour_term     r-i                  paired_nights_yearly_mean_2024_minus_2018  0.205165  0.067540  3.037682                     3+3       NaN            NaN       NaN
+8               no_colour_term     r-i                   yearly_median_difference_2024_minus_2018  0.114447  0.264985  0.431900                 9,3,8,3       NaN            NaN       NaN
+9               no_colour_term     r-i                      OLS_slope_dcolour_dr_paired_2018_2024  0.103827  0.021057  4.930699                      20  0.384543            NaN       NaN
+10              no_colour_term     r-i  OLS_slope_dcolour_dr_paired_2018_2024_YEARBLOCK_bootstrap  0.103827  0.029656  3.501060  20 nights in 7 seasons  0.384543  [0.089,0.199]       NaN
+11              no_colour_term     r-i                 TheilSen_slope_dcolour_dr_paired_2018_2024  0.108682  0.029710  3.658125                      20  0.402524  [0.068,0.184]       NaN
+12              no_colour_term     r-i            WLS_slope_dcolour_dr_paired_2018_2024_errscaled  0.113750  0.017711  6.422578                      20  0.421296            NaN       NaN
+13              no_colour_term     r-i                      Spearman_colour_vs_r_paired_2018_2024  0.706767       NaN       NaN                      20       NaN            NaN  0.000494
+14        with_ZTF_colour_term     g-r                  paired_nights_yearly_mean_2024_minus_2018  0.659710  0.147895  4.460659                     5+5       NaN            NaN       NaN
+15        with_ZTF_colour_term     g-r                   yearly_median_difference_2024_minus_2018  0.496419  0.275765  1.800150                 5,9,5,8       NaN            NaN       NaN
+16        with_ZTF_colour_term     g-r                      OLS_slope_dcolour_dr_paired_2018_2024  0.227502  0.042197  5.391480                      37  0.614871            NaN       NaN
+17        with_ZTF_colour_term     g-r  OLS_slope_dcolour_dr_paired_2018_2024_YEARBLOCK_bootstrap  0.227502  0.061781  3.682413  37 nights in 7 seasons  0.614871  [0.146,0.379]       NaN
+18        with_ZTF_colour_term     g-r                 TheilSen_slope_dcolour_dr_paired_2018_2024  0.176235  0.052863  3.333827                      37  0.476312  [0.102,0.309]       NaN
+19        with_ZTF_colour_term     g-r            WLS_slope_dcolour_dr_paired_2018_2024_errscaled  0.148347  0.029303  5.062526                      37  0.400938            NaN       NaN
+20        with_ZTF_colour_term     g-r                      Spearman_colour_vs_r_paired_2018_2024  0.652916       NaN       NaN                      37       NaN            NaN  0.000012
+21        with_ZTF_colour_term     r-i                  paired_nights_yearly_mean_2024_minus_2018  0.211064  0.065332  3.230634                     3+3       NaN            NaN       NaN
+22        with_ZTF_colour_term     r-i                   yearly_median_difference_2024_minus_2018  0.126614  0.258822  0.489192                 9,3,8,3       NaN            NaN       NaN
+23        with_ZTF_colour_term     r-i                      OLS_slope_dcolour_dr_paired_2018_2024  0.104676  0.019588  5.343878                      20  0.387688            NaN       NaN
+24        with_ZTF_colour_term     r-i  OLS_slope_dcolour_dr_paired_2018_2024_YEARBLOCK_bootstrap  0.104676  0.020075  5.214351  20 nights in 7 seasons  0.387688  [0.094,0.168]       NaN
+25        with_ZTF_colour_term     r-i                 TheilSen_slope_dcolour_dr_paired_2018_2024  0.120157  0.029486  4.075030                      20  0.445027  [0.065,0.181]       NaN
+26        with_ZTF_colour_term     r-i            WLS_slope_dcolour_dr_paired_2018_2024_errscaled  0.110792  0.016517  6.707650                      20  0.410341            NaN       NaN
+27        with_ZTF_colour_term     r-i                      Spearman_colour_vs_r_paired_2018_2024  0.711278       NaN       NaN                      20       NaN            NaN  0.000438
+28                 Gaia_DR4_EP   BP-RP                         TheilSen_slope_dBPRP_dG_all_epochs  0.396905  0.061902  6.411883                      63  0.793811  [0.295,0.538]       NaN
+29                 Gaia_DR4_EP   BP-RP                              OLS_slope_dBPRP_dG_all_epochs  0.264391       NaN       NaN                      63  0.528781            NaN       NaN
+30  NEOWISE_debl_vs_ZTF_forced  dW1/dr            ratio_2024_minus_2014-16_over_r_2024_minus_2018  0.187054       NaN       NaN              see report  2.672194            NaN       NaN

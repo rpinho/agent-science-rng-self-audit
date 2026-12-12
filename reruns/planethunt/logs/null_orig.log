@@ -1,0 +1,59 @@
+[2min] TIC 259233660: 33 SPOC 2-min light curves
+[audit] default_rng(7) -> 7
+{
+ "observed": {
+  "n": 149,
+  "n_positive": 105,
+  "sign_z": 4.997314715166147,
+  "t_depth": 0.0008090740186410933,
+  "t_err": 0.0001112532079757891,
+  "t_snr": 7.272365744430164,
+  "wmean": 0.0008004411949688165,
+  "wmean_err": 9.022501354058122e-05,
+  "chi2_per_dof": 1.7507201640400305,
+  "box_snr": 8.945575785242854,
+  "box_depth_ppm": 790.2937693826661
+ },
+ "null_same_period_other_phases": {
+  "n": 115,
+  "mean": -0.17760034051995288,
+  "std": 0.9985899237254167,
+  "p99": 2.0185542555235254,
+  "max": 2.5310214447247676,
+  "n_ge_observed": 0
+ },
+ "null_random_ephemerides": {
+  "n": 3000,
+  "mean": 0.006849207063378053,
+  "std": 1.0066083955342715,
+  "p99": 2.2678810726941485,
+  "max": 3.259862068533395,
+  "n_ge_observed": 0
+ },
+ "null_sign_z": {
+  "mean": 0.03344931454637898,
+  "std": 1.013200805249701,
+  "n_ge_observed": 0,
+  "n": 600
+ },
+ "null_t_snr": {
+  "mean": 0.03183904339821866,
+  "std": 1.0469579707017358,
+  "n_ge_observed": 0,
+  "n": 600
+ },
+ "null_chi2_per_dof": {
+  "mean": 1.4535086542913576,
+  "std": 0.2546443936177343,
+  "n_ge_observed": 54,
+  "n": 600
+ },
+ "calibrated_snr": 8.880043736805037,
+ "calibrated_sign_z": 4.8991921195684744,
+ "calibrated_t_snr": 6.915775898987519,
+ "look_elsewhere": {
+  "approx_independent_trials_0p5_30d": 95376148.05969085,
+  "gaussian_threshold_1pct_FA": 6.354066556433148,
+  "note": "trial count is a rough estimate (phase steps of dur/2, period steps of dur/4 drift over the baseline); compare with the calibrated SNR"
+ }
+}

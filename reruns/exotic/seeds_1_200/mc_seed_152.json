@@ -1,0 +1,133 @@
+{
+ "seed": 152,
+ "mc_shuffle_2000_per_field": [
+  {
+   "key": "CAND_6PLUS_000",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 150.373,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_6PLUS_004",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 92.608,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_6PLUS_005",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 209.709,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_6PLUS_008",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 112.152,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_6PLUS_010",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 74.84,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_015",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 3.283,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_018",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 409.84,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_019",
+   "n_bg_3deg_tight": 1,
+   "sep_as": 51.619,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": 4.026074862859579
+  },
+  {
+   "key": "CAND_5EX_021",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 25.701,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_030",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 58.666,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_059",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 7.251,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_064",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 2.201,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_066",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 6.883,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_5EX_EB_JERK",
+   "n_bg_3deg_tight": 1,
+   "sep_as": 35.039,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": 5.927938175359472
+  },
+  {
+   "key": "CAND_DEB_W01",
+   "n_bg_3deg_tight": 0,
+   "sep_as": 17.285,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": null
+  },
+  {
+   "key": "CAND_DEB_W02",
+   "n_bg_3deg_tight": 7,
+   "sep_as": 5.499,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": 19.58556006478656
+  },
+  {
+   "key": "CAND_DEB_W03",
+   "n_bg_3deg_tight": 1,
+   "sep_as": 39.605,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": 3.2585271071065582
+  },
+  {
+   "key": "CAND_DEB_S6064",
+   "n_bg_3deg_tight": 8,
+   "sep_as": 1.891,
+   "mc_hit_rate": 0.0,
+   "min_drop_dist_over_sep": 58.25688058274445
+  }
+ ],
+ "mc_total_hits": 0,
+ "mc_total_trials": 36000
+}

@@ -1,0 +1,20 @@
+[2min] TIC 259233660: 33 SPOC 2-min light curves
+[audit] default_rng(5) -> 5
+{
+ "observed": {
+  "sector_chi2_dof": 2.0969481780639905,
+  "trend_sigma": -1.7080371668147432,
+  "trend_ppm_per_yr": -77.95423506264163,
+  "trend_err": 45.639659708351466
+ },
+ "null_sector_chi2_dof": {
+  "mean": 1.0461571231469062,
+  "std": 0.2674354914959745,
+  "frac_ge_obs": 0.0
+ },
+ "null_trend_sigma": {
+  "mean": 0.06489509662208512,
+  "std": 1.1034039600497263,
+  "frac_le_obs": 0.07
+ }
+}

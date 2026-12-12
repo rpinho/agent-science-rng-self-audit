@@ -1,0 +1,29 @@
+diff -ru a/scripts/08_injection.py b/scripts/08_injection.py
+--- a/scripts/08_injection.py	2026-12-12 06:52:14
++++ b/scripts/08_injection.py	2026-12-12 07:05:14
+@@ -49,7 +49,7 @@
+ 
+ if __name__ == "__main__":
+     H = hosts(); print("hosts:", H)
+-    jobs = [(h, P, d2, 1000 * i + 10 * j + k) for i, h in enumerate(H) for j, P in enumerate(PS) for k, d2 in enumerate(D2S)]
++    jobs = [(h, P, d2, int(os.environ.get("SEED_OFFSET", "0")) + 1000 * i + 10 * j + k) for i, h in enumerate(H) for j, P in enumerate(PS) for k, d2 in enumerate(D2S)]
+     with Pool(int(sys.argv[1]) if len(sys.argv) > 1 else 8) as p:
+         res = [r for rr in p.map(job, jobs) for r in rr]
+     df = pd.DataFrame(res); df.to_csv(f"{OUT}/injection.csv", index=False)
+diff -ru a/scripts/battery.py b/scripts/battery.py
+--- a/scripts/battery.py	2026-12-12 06:52:14
++++ b/scripts/battery.py	2026-12-12 07:04:34
+@@ -3,11 +3,11 @@
+ import numpy as np, pandas as pd
+ from scipy.linalg import cholesky, solve_triangular
+ 
+-W = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++W = os.environ.get("WORKDIR", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ D = f"{W}/data"; C = f"{D}/epoch_cache"
+ NS_PER_DAY = 86400e9
+ YR = 365.25
+-RNG_SEED = 20261211
++RNG_SEED = int(os.environ.get("RNG_SEED", "20261211"))
+ 
+ # ---------------------------------------------------------------- epoch astrometry
+ def _tup(v):

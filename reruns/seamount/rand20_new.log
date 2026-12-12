@@ -1,0 +1,5 @@
+{101: 2, 202: 2, 303: 0} cached of 20
+{101: 1, 202: 1, 303: 0} overlap with seed-42 set 654 pool
+seed 101: evaluated 20/20, pass 7/20, MAE 95.7 m, RMSE 112.8 m
+seed 202: evaluated 20/20, pass 6/20, MAE 43.9 m, RMSE 69.8 m
+seed 303: evaluated 20/20, pass 4/20, MAE 224.9 m, RMSE 338.2 m
