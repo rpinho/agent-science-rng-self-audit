@@ -1,5 +1,7 @@
 # Did our AI agents report random numbers as data? A self-audit of 17 open-science repos
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25127585.svg)](https://doi.org/10.5281/zenodo.25127585)
+
 Blacklight found about 500 published papers that report NumPy random output as data. This repository checks our own agent-built open-science releases for the same failure: a coding agent quietly generating random or synthetic numbers that end up presented as results.
 
 **Result: we found no generated values passed off as observations in the code and files we examined.** Across 17 public repositories and 13 release branches we found more than 100 calls to a random generator. Each is one of:
